@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projekt · Madori</title>
+  <meta name="description" content="Projekt studia Madori: pravi 3D model nepremičnine.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/project.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="index.html" aria-label="Madori, na začetek">madori</a>
+      <nav class="site-nav" aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html#projekti" aria-current="page">Projekti</a></li>
+          <li><a href="index.html#kaj-delamo">Kaj delamo</a></li>
+          <li><a href="index.html#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Filled in by js/project.js from data/projects.json (?slug=...). -->
+  <main id="vsebina">
+    <article id="project" aria-live="polite">
+      <noscript><div class="wrap detail-head"><p>Za prikaz projekta je potreben JavaScript.</p></div></noscript>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap label">
+      <span>© <span data-year>2026</span> Madori</span>
+      <span>3D modeli nepremičnin · Slovenija</span>
+      <a href="#vsebina">Na vrh</a>
+    </div>
+  </footer>
+</body>
+</html>

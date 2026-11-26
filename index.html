@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madori · Pravi 3D modeli nepremičnin</title>
+  <meta name="description" content="Madori izdeluje prave, fotorealistične 3D modele nepremičnin, zunanjost in notranjost, v Blenderju. Za nepremičninske agencije, investitorje in graditelje v Sloveniji.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <!-- Temporary wordmark: replace text or swap for an <img> logo later. -->
+      <a class="wordmark" href="index.html" aria-label="Madori, na začetek">madori</a>
+      <nav class="site-nav" aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="#projekti">Projekti</a></li>
+          <li><a href="#kaj-delamo">Kaj delamo</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="vsebina">
+
+    <!-- HERO: statement left (5 cols), image bleeding off the right edge. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap grid">
+        <div class="hero-text">
+          <p class="label">3D modeli nepremičnin</p>
+          <h1 class="hero-title" id="hero-title">Izdelujemo <em>prave</em> 3D modele nepremičnin.</h1>
+          <p class="hero-lede">Zunanjost in notranjost, izdelani v Blenderju in postavljeni v resnično okolico. Tudi za stavbe, ki zaenkrat obstajajo samo v načrtih.</p>
+          <dl class="hero-meta label">
+            <dt>Za</dt><dd class="label--ink">agencije, investitorje, graditelje</dd>
+            <dt>Iz</dt><dd class="label--ink">prostorskih podatkov, fotografij, načrtov</dd>
+          </dl>
+        </div>
+
+        <!-- ILLUSTRATIVE IMAGE: a licensed stock photo (Unsplash), not our own
+             render. Replace assets/hero.jpg with a real render and remove the
+             "Ilustrativni prikaz" caption. -->
+        <figure class="hero-media">
+          <div class="media reveal" style="--ratio: 4 / 3">
+            <img src="assets/hero.jpg" alt="Sodobna dvonadstropna hiša z velikimi steklenimi površinami ob mraku, notranjost je osvetljena" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="label media-caption">Ilustrativni prikaz</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- KAJ DELAMO: how a model is built (layers) and what the client gets.
+         Hairline index rows next to one drawing; deliberately no feature cards. -->
+    <section class="section" id="kaj-delamo" aria-labelledby="kaj-delamo-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label num">01</span>
+          <span class="label">Kaj delamo</span>
+        </div>
+        <div class="grid">
+          <div class="build-intro">
+            <h2 class="section-title" id="kaj-delamo-title">Model, ki stoji na pravem mestu.</h2>
+            <p style="margin-top: 1.5em">Vsak model začnemo z resničnim prostorom. Iz odprtih državnih podatkov, katastra stavb in lidarskega posnetka Slovenije, zgradimo teren, stavbo in njeno okolico na pravih koordinatah.</p>
+            <p>Nato model s fotografijami in posnetki z drona dopolnimo s fasadami, materiali in podrobnostmi. Notranjost izdelamo iz fotografij prostora ali iz načrtov, če stavba še ni zgrajena. Prizore izrišemo v Blenderju, fotorealistično.</p>
+          </div>
+
+          <figure class="build-fig">
+            <figcaption class="label">En model: okolica, stavba in notranjost</figcaption>
+              <svg viewBox="-60 -40 460 280" role="img" aria-label="Aksonometrična risba stavbe s prosto potjo kamere od zunaj skozi prostore">
+                <line x1="200.0" y1="40.0" x2="380.1" y2="144.0"/>
+                <line x1="380.1" y1="144.0" x2="245.0" y2="222.0"/>
+                <line x1="245.0" y1="222.0" x2="64.9" y2="118.0"/>
+                <line x1="64.9" y1="118.0" x2="200.0" y2="40.0"/>
+                <line x1="200.0" y1="-27.6" x2="380.1" y2="76.4"/>
+                <line x1="380.1" y1="76.4" x2="245.0" y2="154.4"/>
+                <line x1="245.0" y1="154.4" x2="64.9" y2="50.4"/>
+                <line x1="64.9" y1="50.4" x2="200.0" y2="-27.6"/>
+                <line x1="200.0" y1="40.0" x2="200.0" y2="-27.6"/>
+                <line x1="380.1" y1="144.0" x2="380.1" y2="76.4"/>
+                <line x1="245.0" y1="222.0" x2="245.0" y2="154.4"/>
+                <line x1="64.9" y1="118.0" x2="64.9" y2="50.4"/>
+                <line x1="290.1" y1="92.0" x2="155.0" y2="170.0"/>
+                <line x1="290.1" y1="24.4" x2="155.0" y2="102.4"/>
+                <line x1="290.1" y1="92.0" x2="290.1" y2="24.4"/>
+                <line x1="155.0" y1="170.0" x2="155.0" y2="102.4"/>
+                <line x1="121.2" y1="85.5" x2="211.3" y2="137.5"/>
+                <line x1="121.2" y1="17.9" x2="211.3" y2="69.9"/>
+                <line x1="121.2" y1="85.5" x2="121.2" y2="17.9"/>
+                <path d="M-47.7,63.4 C-19.6,66.7 79.9,85.1 121.2,82.9 C162.5,80.7 170.0,48.2 200.0,50.4 C230.0,52.6 293.8,80.7 301.3,95.9 C308.8,111.1 252.5,119.7 245.0,141.4 C237.5,163.1 254.4,211.8 256.3,225.9" class="path"/>
+                <circle cx="256.3" cy="225.9" r="4" class="dot"/>
+              </svg>
+          </figure>
+
+          <ol class="layers" aria-label="Plasti modela">
+            <li class="layer">
+              <span class="label num">01</span>
+              <h3>Teren in okolica</h3>
+              <p>Relief, sosednje stavbe in drevesa iz lidarskega posnetka in katastra. Pogledi z balkona in sence ob različnih urah so takšni kot na lokaciji.</p>
+            </li>
+            <li class="layer">
+              <span class="label num">02</span>
+              <h3>Stavba</h3>
+              <p>Geometrija stavbe, natančno umeščena na parcelo. Pri obstoječi stavbi izhajamo iz podatkov in posnetkov, pri novogradnji iz načrtov.</p>
+            </li>
+            <li class="layer">
+              <span class="label num">03</span>
+              <h3>Fasade in materiali</h3>
+              <p>Ometi, les, kamen, okna in streha, povzeti po fotografijah in posnetkih z drona ali po izbranih materialih iz projekta.</p>
+            </li>
+            <li class="layer">
+              <span class="label num">04</span>
+              <h3>Notranjost</h3>
+              <p>Prostori z opremo, materiali in dnevno svetlobo, ki prihaja skozi prava okna glede na lego stavbe.</p>
+            </li>
+          </ol>
+
+          <div class="deliver">
+            <div class="deliver-col">
+              <h3 class="label label--ink">Kaj dobite</h3>
+              <dl>
+                <dt>Fotorealistični prizori</dt>
+                <dd>Zunanjost in notranjost, podnevi ali ob mraku, v formatih za oglase, prospekte in predstavitve.</dd>
+                <!-- TODO: confirm with the Blender side that the web viewer is ready for clients before launch. -->
+                <dt>Ogled v brskalniku</dt>
+                <dd>Model, po katerem se ogledovalec sprehodi sam, brez namestitve programov.</dd>
+              </dl>
+            </div>
+            <div class="deliver-col">
+              <h3 class="label label--ink">Kaj potrebujemo od vas</h3>
+              <dl>
+                <dt>Lokacijo</dt>
+                <dd>Naslov ali katastrsko občino in parcelno številko.</dd>
+                <dt>Načrte ali fotografije</dt>
+                <dd>Načrte za stavbo, ki še ni zgrajena, ali fotografije obstoječih prostorov.</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJEKTI: rendered by js/main.js from data/projects.json. -->
+    <section class="section" id="projekti" aria-labelledby="projekti-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label num">02</span>
+          <span class="label">Projekti</span>
+        </div>
+        <h2 class="section-title" id="projekti-title">Izbrani projekti</h2>
+        <!-- Remove this note once the list holds real projects. -->
+        <p class="label projects-note">Prikazani projekti so primeri z ilustrativnimi fotografijami.</p>
+        <ol class="project-list" id="project-list" aria-live="polite">
+          <li><noscript><p class="projects-error">Za prikaz projektov je potreben JavaScript.</p></noscript></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ZA KOGA: index-style rows (number, name, paragraph) separated by hairlines. -->
+    <section class="section" id="za-koga" aria-labelledby="za-koga-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label num">03</span>
+          <span class="label">Za koga</span>
+        </div>
+        <h2 class="section-title" id="za-koga-title" style="margin-bottom: clamp(40px, 6vw, 72px)">Za tiste, ki nepremičnine prodajajo, financirajo in gradijo.</h2>
+        <div class="audience">
+          <article class="audience-row">
+            <span class="num">a</span>
+            <h3>Nepremičninske agencije</h3>
+            <p>Kupcu pokažete nepremičnino v celoti: stavbo, okolico in notranjost, s pogledi in svetlobo, kakršni so na lokaciji. Prizore uporabite v oglasih, predstavitvah in pri ogledu na daljavo.</p>
+          </article>
+          <article class="audience-row">
+            <span class="num">b</span>
+            <h3>Investitorji</h3>
+            <p>Projekt presodite v prostoru, preden je zgrajen. Ker model stoji na pravi parceli, vidite tudi, kaj ga obdaja: teren, sosednje stavbe, poglede in sence skozi dan.</p>
+          </article>
+          <article class="audience-row">
+            <span class="num">c</span>
+            <h3>Graditelji</h3>
+            <p>Enote lahko predstavite in tržite že v fazi načrtovanja. Kupci vidijo zunanjost in notranjost stanovanja, za katero se odločajo, čeprav na gradbišču še ni sten.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section contact" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label num">04</span>
+          <span class="label">Kontakt</span>
+        </div>
+        <div class="grid">
+          <div class="contact-aside">
+            <h2 class="section-title" id="kontakt-title">Pošljite nam lokacijo, načrte ali vprašanje.</h2>
+            <p style="margin-top: 1.5em">Povejte nam, za kakšno nepremičnino gre in v kateri fazi je. Če jo imate, dodajte parcelno številko.</p>
+            <!-- PLACEHOLDER e-mail: change in both places (href and text), and in js/site.js (CONTACT_EMAIL). -->
+            <a class="contact-mail" href="mailto:info@madori.si">info@madori.si</a>
+          </div>
+
+          <!--
+            Contact form. No backend yet.
+            To connect an external form service (Formspree, Basin, Getform, ...):
+            put the service's endpoint URL into the action attribute, e.g.
+              action="https://formspree.io/f/xxxxxxx"
+            js/site.js then submits it with fetch (no page reload). Field names
+            (name, email, message) are the ones these services expect.
+          -->
+          <form class="contact-form" id="contact-form" action="" method="POST" novalidate>
+            <div class="field">
+              <label class="label" for="f-name">Ime</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label class="label" for="f-email">E-pošta</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label class="label" for="f-message">Sporočilo</label>
+              <textarea id="f-message" name="message" rows="5" required></textarea>
+            </div>
+            <!-- Honeypot against spam bots: hidden from people, ignored if empty. -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="f-company">Ne izpolnjujte</label>
+              <input id="f-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="form-foot">
+              <button class="btn" type="submit">Pošlji sporočilo</button>
+              <p class="form-status label" id="form-status" role="status"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap label">
+      <span>© <span data-year>2026</span> Madori</span>
+      <span>3D modeli nepremičnin · Slovenija</span>
+      <a href="#vsebina">Na vrh</a>
+    </div>
+  </footer>
+</body>
+</html>

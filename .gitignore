@@ -1,0 +1,4 @@
+.DS_Store
+# Screenshots of third-party sites and outdated QA shots: kept locally, not published.
+docs/research-shots/
+docs/qa-shots/

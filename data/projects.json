@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "primer-enodruzinska-hisa",
+    "example": true,
+    "title": "Enodružinska hiša z vrtom",
+    "location": "Osrednjeslovenska regija",
+    "type": "both",
+    "year": 2026,
+    "status": "planned",
+    "cover": "assets/projects/primer-enodruzinska-hisa/cover.jpg",
+    "coverAlt": "Pritlična sodobna hiša z lesenimi lamelami, kamnito steno in tlakovano potjo skozi travnik",
+    "description": "Pritlična hiša z ravno streho, postavljena na rob vrta. Model zajema hišo s parcelo in sosednjimi stavbami, tako da je razvidno, kako bo stavba stala v ulici.\n\nV notranjosti sta prikazana dnevni prostor s pogledom na vrt in kopalnica, osvetljena z dnevno svetlobo glede na lego hiše.",
+    "gallery": [
+      { "src": "assets/projects/primer-enodruzinska-hisa/02.jpg", "alt": "Kopalnica s prostostoječo kadjo, kamnitimi stenami in oknom", "caption": "Kopalnica", "size": "left" },
+      { "src": "assets/projects/primer-enodruzinska-hisa/01.jpg", "alt": "Dnevni prostor z veliko stekleno steno proti zelenju", "caption": "Dnevni prostor", "size": "right" }
+    ]
+  },
+  {
+    "slug": "primer-stanovanje",
+    "example": true,
+    "title": "Stanovanje v mestnem bloku",
+    "location": "Ljubljana",
+    "type": "interior",
+    "year": 2026,
+    "status": "built",
+    "cover": "assets/projects/primer-stanovanje/cover.jpg",
+    "coverAlt": "Svetla dnevna soba s sivo sedežno garnituro in velikim oknom",
+    "description": "Prenovljeno trisobno stanovanje v obstoječem bloku. Prostori so izdelani iz fotografij obstoječega stanja, oprema in materiali pa po predlogu prenove.\n\nKupec vidi stanovanje opremljeno, s pravimi razmerji in svetlobo, še preden se prenova začne.",
+    "gallery": [
+      { "src": "assets/projects/primer-stanovanje/01.jpg", "alt": "Kuhinja z otokom, barskimi stoli in lesenimi omarami", "caption": "Kuhinja z otokom" },
+      { "src": "assets/projects/primer-stanovanje/02.jpg", "alt": "Spalnica z lesenim vzglavjem in vgradnimi omarami", "caption": "Spalnica" }
+    ]
+  },
+  {
+    "slug": "primer-stanovanjski-kompleks",
+    "example": true,
+    "title": "Večstanovanjska stavba",
+    "location": "Štajerska",
+    "type": "exterior",
+    "year": 2026,
+    "status": "planned",
+    "cover": "assets/projects/primer-stanovanjski-kompleks/cover.jpg",
+    "coverAlt": "Večstanovanjska stavba z balkoni in zasaditvijo na fasadi",
+    "description": "Stanovanjska stavba z zasajenimi balkoni v fazi načrtovanja. Model je izdelan iz projektne dokumentacije in postavljen na parcelo skupaj z obstoječim terenom in sosednjimi stavbami.\n\nPrizori so namenjeni trženju stanovanj pred začetkom gradnje.",
+    "gallery": [
+      { "src": "assets/projects/primer-stanovanjski-kompleks/01.jpg", "alt": "Fasada s kamnito oblogo in balkoni ob mraku", "caption": "Fasada ob mraku", "size": "left", "ratio": "4 / 5" }
+    ]
+  },
+  {
+    "slug": "primer-hisa-na-pobocju",
+    "example": true,
+    "title": "Hiša na pobočju",
+    "location": "Gorenjska",
+    "type": "both",
+    "year": 2026,
+    "status": "planned",
+    "cover": "assets/projects/primer-hisa-na-pobocju/cover.jpg",
+    "coverAlt": "Sodobna lesena hiša z velikim oknom na travnatem pobočju",
+    "description": "Nadomestna gradnja na strmi parceli. Ker model vključuje teren iz lidarskega posnetka, je jasno, kako se hiša spušča po pobočju in kaj se vidi iz posameznih prostorov.\n\nV notranjosti sta prikazana dnevni prostor s kaminom in spalnica.",
+    "gallery": [
+      { "src": "assets/projects/primer-hisa-na-pobocju/01.jpg", "alt": "Dnevni prostor s kaminom, usnjenimi naslanjači in oknom proti gozdu", "caption": "Dnevni prostor" },
+      { "src": "assets/projects/primer-hisa-na-pobocju/02.jpg", "alt": "Svetla spalnica z oblazinjeno posteljo", "caption": "Spalnica" }
+    ]
+  },
+  {
+    "slug": "primer-apartmajska-hisa",
+    "example": true,
+    "title": "Apartmajska hiša",
+    "location": "Alpska dolina",
+    "type": "both",
+    "year": 2026,
+    "status": "planned",
+    "cover": "assets/projects/primer-apartmajska-hisa/cover.jpg",
+    "coverAlt": "Lesene hiše s strmimi temnimi strehami med drevesi",
+    "description": "Skupina manjših apartmajskih hiš s strmo streho. Zunanji prizori kažejo hiše v gozdnem robu, notranji pa mansardne prostore pod lesenim ostrešjem.\n\nModel služi kot osnova za prodajo apartmajev pred zaključkom gradnje.",
+    "gallery": [
+      { "src": "assets/projects/primer-apartmajska-hisa/01.jpg", "alt": "Jedilna miza pod poševnim lesenim stropom", "caption": "Mansarda", "size": "left", "ratio": "4 / 5" },
+      { "src": "assets/projects/primer-apartmajska-hisa/02.jpg", "alt": "Dnevni prostor z lesenimi poudarki in naravno svetlobo", "caption": "Dnevni prostor", "size": "right" }
+    ]
+  }
+]
