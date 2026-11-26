@@ -83,7 +83,7 @@
           '</dl>' +
         '</aside>' +
         '<div class="detail-text">' + description +
-          (p.example ? '<p class="example-note label">Primer. Fotografije so ilustrativne in niso naš izdelek; projekt ni resnično naročilo.</p>' : '') +
+          (p.example ? '<p class="example-note label">Primer · ilustrativne fotografije · ni resnično naročilo</p>' : '') +
         '</div>' +
       '</div>' +
 

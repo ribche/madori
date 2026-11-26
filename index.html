@@ -37,8 +37,7 @@
       <div class="wrap grid">
         <div class="hero-text">
           <p class="label">3D modeli nepremičnin</p>
-          <h1 class="hero-title" id="hero-title">Izdelujemo <em>prave</em> 3D modele nepremičnin.</h1>
-          <p class="hero-lede">Zunanjost in notranjost, izdelani v Blenderju in postavljeni v resnično okolico. Tudi za stavbe, ki zaenkrat obstajajo samo v načrtih.</p>
+          <h1 class="hero-title" id="hero-title">Pravi model.<br> <em>Prava</em> lokacija.</h1>
           <dl class="hero-meta label">
             <dt>Za</dt><dd class="label--ink">agencije, investitorje, graditelje</dd>
             <dt>Iz</dt><dd class="label--ink">prostorskih podatkov, fotografij, načrtov</dd>
@@ -57,19 +56,33 @@
       </div>
     </section>
 
+    <!-- PROJEKTI: rendered by js/main.js from data/projects.json. -->
+    <section class="section" id="projekti" aria-labelledby="projekti-title">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label num">01</span>
+          <span class="label">Projekti</span>
+        </div>
+        <h2 class="section-title" id="projekti-title">Izbrani projekti</h2>
+        <!-- Remove this note once the list holds real projects. -->
+        <p class="label projects-note">Primeri · ilustrativne fotografije</p>
+        <ol class="project-list" id="project-list" aria-live="polite">
+          <li><noscript><p class="projects-error">Za prikaz projektov je potreben JavaScript.</p></noscript></li>
+        </ol>
+      </div>
+    </section>
+
     <!-- KAJ DELAMO: how a model is built (layers) and what the client gets.
          Hairline index rows next to one drawing; deliberately no feature cards. -->
     <section class="section" id="kaj-delamo" aria-labelledby="kaj-delamo-title">
       <div class="wrap">
         <div class="section-head">
-          <span class="label num">01</span>
+          <span class="label num">02</span>
           <span class="label">Kaj delamo</span>
         </div>
         <div class="grid">
           <div class="build-intro">
-            <h2 class="section-title" id="kaj-delamo-title">Model, ki stoji na pravem mestu.</h2>
-            <p style="margin-top: 1.5em">Vsak model začnemo z resničnim prostorom. Iz odprtih državnih podatkov, katastra stavb in lidarskega posnetka Slovenije, zgradimo teren, stavbo in njeno okolico na pravih koordinatah.</p>
-            <p>Nato model s fotografijami in posnetki z drona dopolnimo s fasadami, materiali in podrobnostmi. Notranjost izdelamo iz fotografij prostora ali iz načrtov, če stavba še ni zgrajena. Prizore izrišemo v Blenderju, fotorealistično.</p>
+            <h2 class="section-title" id="kaj-delamo-title">Model na pravem mestu.</h2>
           </div>
 
           <figure class="build-fig">
@@ -103,22 +116,22 @@
             <li class="layer">
               <span class="label num">01</span>
               <h3>Teren in okolica</h3>
-              <p>Relief, sosednje stavbe in drevesa iz lidarskega posnetka in katastra. Pogledi z balkona in sence ob različnih urah so takšni kot na lokaciji.</p>
+              <p>Lidar in kataster. Pravi pogledi, prave sence.</p>
             </li>
             <li class="layer">
               <span class="label num">02</span>
               <h3>Stavba</h3>
-              <p>Geometrija stavbe, natančno umeščena na parcelo. Pri obstoječi stavbi izhajamo iz podatkov in posnetkov, pri novogradnji iz načrtov.</p>
+              <p>Na pravi parceli. Iz podatkov ali načrtov.</p>
             </li>
             <li class="layer">
               <span class="label num">03</span>
               <h3>Fasade in materiali</h3>
-              <p>Ometi, les, kamen, okna in streha, povzeti po fotografijah in posnetkih z drona ali po izbranih materialih iz projekta.</p>
+              <p>Po fotografijah in posnetkih z drona.</p>
             </li>
             <li class="layer">
               <span class="label num">04</span>
               <h3>Notranjost</h3>
-              <p>Prostori z opremo, materiali in dnevno svetlobo, ki prihaja skozi prava okna glede na lego stavbe.</p>
+              <p>Oprema, materiali, dnevna svetloba.</p>
             </li>
           </ol>
 
@@ -127,39 +140,23 @@
               <h3 class="label label--ink">Kaj dobite</h3>
               <dl>
                 <dt>Fotorealistični prizori</dt>
-                <dd>Zunanjost in notranjost, podnevi ali ob mraku, v formatih za oglase, prospekte in predstavitve.</dd>
+                <dd>Zunaj in znotraj. Dan ali mrak.</dd>
                 <!-- TODO: confirm with the Blender side that the web viewer is ready for clients before launch. -->
                 <dt>Ogled v brskalniku</dt>
-                <dd>Model, po katerem se ogledovalec sprehodi sam, brez namestitve programov.</dd>
+                <dd>Sprehod po modelu, brez namestitve.</dd>
               </dl>
             </div>
             <div class="deliver-col">
               <h3 class="label label--ink">Kaj potrebujemo od vas</h3>
               <dl>
-                <dt>Lokacijo</dt>
-                <dd>Naslov ali katastrsko občino in parcelno številko.</dd>
-                <dt>Načrte ali fotografije</dt>
-                <dd>Načrte za stavbo, ki še ni zgrajena, ali fotografije obstoječih prostorov.</dd>
+                <dt>Lokacija</dt>
+                <dd>Naslov ali parcelna številka.</dd>
+                <dt>Načrti ali fotografije</dt>
+                <dd>Za novogradnjo ali obstoječe prostore.</dd>
               </dl>
             </div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- PROJEKTI: rendered by js/main.js from data/projects.json. -->
-    <section class="section" id="projekti" aria-labelledby="projekti-title">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="label num">02</span>
-          <span class="label">Projekti</span>
-        </div>
-        <h2 class="section-title" id="projekti-title">Izbrani projekti</h2>
-        <!-- Remove this note once the list holds real projects. -->
-        <p class="label projects-note">Prikazani projekti so primeri z ilustrativnimi fotografijami.</p>
-        <ol class="project-list" id="project-list" aria-live="polite">
-          <li><noscript><p class="projects-error">Za prikaz projektov je potreben JavaScript.</p></noscript></li>
-        </ol>
       </div>
     </section>
 
@@ -170,22 +167,22 @@
           <span class="label num">03</span>
           <span class="label">Za koga</span>
         </div>
-        <h2 class="section-title" id="za-koga-title" style="margin-bottom: clamp(40px, 6vw, 72px)">Za tiste, ki nepremičnine prodajajo, financirajo in gradijo.</h2>
+        <h2 class="section-title" id="za-koga-title" style="margin-bottom: clamp(40px, 6vw, 72px)">Za tiste, ki prodajajo, financirajo in gradijo.</h2>
         <div class="audience">
           <article class="audience-row">
             <span class="num">a</span>
-            <h3>Nepremičninske agencije</h3>
-            <p>Kupcu pokažete nepremičnino v celoti: stavbo, okolico in notranjost, s pogledi in svetlobo, kakršni so na lokaciji. Prizore uporabite v oglasih, predstavitvah in pri ogledu na daljavo.</p>
+            <h3>Agencije</h3>
+            <p>Stavba, okolica in notranjost v enem. Za oglase in oglede na daljavo.</p>
           </article>
           <article class="audience-row">
             <span class="num">b</span>
             <h3>Investitorji</h3>
-            <p>Projekt presodite v prostoru, preden je zgrajen. Ker model stoji na pravi parceli, vidite tudi, kaj ga obdaja: teren, sosednje stavbe, poglede in sence skozi dan.</p>
+            <p>Projekt v prostoru, preden je zgrajen. Teren, sosedje, sence.</p>
           </article>
           <article class="audience-row">
             <span class="num">c</span>
             <h3>Graditelji</h3>
-            <p>Enote lahko predstavite in tržite že v fazi načrtovanja. Kupci vidijo zunanjost in notranjost stanovanja, za katero se odločajo, čeprav na gradbišču še ni sten.</p>
+            <p>Prodaja že v fazi načrtovanja. Kupec vidi stanovanje pred prvo steno.</p>
           </article>
         </div>
       </div>
@@ -200,8 +197,8 @@
         </div>
         <div class="grid">
           <div class="contact-aside">
-            <h2 class="section-title" id="kontakt-title">Pošljite nam lokacijo, načrte ali vprašanje.</h2>
-            <p style="margin-top: 1.5em">Povejte nam, za kakšno nepremičnino gre in v kateri fazi je. Če jo imate, dodajte parcelno številko.</p>
+            <h2 class="section-title" id="kontakt-title">Imate projekt v mislih?</h2>
+            <p class="contact-lede">Z veseljem se pogovorimo, tudi če je šele ideja.</p>
             <!-- PLACEHOLDER e-mail: change in both places (href and text), and in js/site.js (CONTACT_EMAIL). -->
             <a class="contact-mail" href="mailto:info@madori.si">info@madori.si</a>
           </div>
