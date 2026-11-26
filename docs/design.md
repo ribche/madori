@@ -40,7 +40,7 @@ Dve barvi plus nevtralne. Topel papir namesto čiste bele zato, ker večina razi
 - Tanke črte (1px, `--rule` ali `--ink`) namesto senc. Vogali so ostri povsod; nobenih mehkih senc, nobenega glassmorphisma.
 - Oznake z velikimi črkami in razmikom (`letter-spacing: .08em`) v mono pisavi.
 - Placeholder polja so namerno videti kot polja na tehnični risbi: nevtralna ploskev, oznaka "Placeholder" in opis, kaj tja sodi, ter tanki koti za obrez. Hero placeholder ima preprosto aksonometrično črtno risbo hiše, da tudi brez renderja takoj sporoča "3D model".
-- Wordmark: "madori" v Newsreader ležeče, z malo začetnico. Začasen, enostavno zamenljiv.
+- Wordmark: "MADORI" v IBM Plex Mono 500 z velikim razmikom med črkami, bel na temni glavi, kot oznaka v glavi tehnične risbe. Začasen, enostavno zamenljiv.
 
 ## Gibanje
 
