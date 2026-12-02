@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Madori · Pravi 3D modeli nepremičnin</title>
+  <title>Madori · 3D modeli nepremičnin</title>
   <meta name="description" content="Madori izdeluje prave, fotorealistične 3D modele nepremičnin, zunanjost in notranjost, v Blenderju. Za nepremičninske agencije, investitorje in graditelje v Sloveniji.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/site.js" defer></script>
   <script src="js/main.js" defer></script>
+  <script src="js/hero.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
@@ -19,11 +20,11 @@
   <header class="site-header">
     <div class="wrap">
       <!-- Temporary wordmark: replace text or swap for an <img> logo later. -->
-      <a class="wordmark" href="index.html" aria-label="Madori, na začetek">madori</a>
+      <p class="brand"><a class="wordmark" href="index.html" aria-label="Madori, na začetek">Madori</a><span class="tagline">3D modeli nepremičnin · Slovenija</span></p>
       <nav class="site-nav" aria-label="Glavna navigacija">
         <ul>
           <li><a href="#projekti">Projekti</a></li>
-          <li><a href="#kaj-delamo">Kaj delamo</a></li>
+          <li><a href="#tehnologija">Tehnologija</a></li>
           <li><a href="#kontakt">Kontakt</a></li>
         </ul>
       </nav>
@@ -32,27 +33,54 @@
 
   <main id="vsebina">
 
-    <!-- HERO: statement left (5 cols), image bleeding off the right edge. -->
+    <!-- HERO (layout 1): statement, then the point cloud / render slider across
+         the full width, then the rotating question, audience and the call to action.
+         ILLUSTRATIVE: the point cloud is drawn by js/hero.js and is not real lidar,
+         assets/hero.jpg is an Unsplash photo (not our render), and the cadastre
+         card is an invented example. Replace them with a real model. -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap grid">
-        <div class="hero-text">
-          <p class="label">3D modeli nepremičnin</p>
-          <h1 class="hero-title" id="hero-title">Pravi model.<br> <em>Prava</em> lokacija.</h1>
-          <dl class="hero-meta label">
-            <dt>Za</dt><dd class="label--ink">agencije, investitorje, graditelje</dd>
-            <dt>Iz</dt><dd class="label--ink">prostorskih podatkov, fotografij, načrtov</dd>
-          </dl>
+      <div class="wrap">
+        <div class="hero-top">
+          <h1 class="hero-title" id="hero-title">En 3D model odgovori na vsa vprašanja o nepremičnini.</h1>
+          <p class="hero-sub">Na pravi parceli, s pravim terenom in soncem.</p>
         </div>
 
-        <!-- ILLUSTRATIVE IMAGE: a licensed stock photo (Unsplash), not our own
-             render. Replace assets/hero.jpg with a real render and remove the
-             "Ilustrativni prikaz" caption. -->
-        <figure class="hero-media">
-          <div class="media reveal" style="--ratio: 3 / 2">
-            <img src="assets/hero.jpg" alt="Sodobna dvonadstropna hiša z velikimi steklenimi površinami ob mraku, notranjost je osvetljena" fetchpriority="high" decoding="async">
+        <div class="compare" data-compare data-split="52">
+          <canvas class="cloud" aria-hidden="true"></canvas>
+          <img class="render" src="assets/hero.jpg" alt="Sodobna dvonadstropna hiša z velikimi steklenimi površinami ob mraku, ilustrativni prikaz" fetchpriority="high" decoding="async">
+          <span class="tag tag--l">Oblak točk · lidar</span>
+          <span class="tag tag--r">Izris · ilustrativno</span>
+          <div class="cadastre" aria-hidden="true">
+            <svg viewBox="0 0 270 150">
+              <g class="pl">
+                <path d="M0 40 L70 30 L80 95 L0 110Z"/><path d="M70 30 L140 22 L150 85 L80 95Z"/>
+                <path d="M150 85 L140 22 L205 18 L215 78Z"/><path d="M205 18 L270 12 V72 L215 78Z"/>
+                <path d="M0 110 L80 95 L88 150 H0Z"/><path d="M150 85 L215 78 L225 150 H160Z"/>
+                <path d="M215 78 L270 72 V150 H225Z"/><path d="M0 0 H270 V12 L0 40Z"/>
+              </g>
+              <path class="mine" d="M80 95 L150 85 L160 150 H88Z"/>
+              <rect class="hs" x="104" y="104" width="30" height="22" transform="rotate(-8 119 115)"/>
+              <text x="18" y="76">1233</text><text x="176" y="118">1235/2</text><text x="96" y="62">1229/1</text>
+              <text class="on" x="96" y="143">1234/5</text>
+            </svg>
+            <p><span>Kataster · parcela</span><span>primer</span></p>
           </div>
-          <figcaption class="label media-caption">Ilustrativni prikaz</figcaption>
-        </figure>
+          <span class="split-line" aria-hidden="true"></span>
+          <span class="split-knob" aria-hidden="true">↔</span>
+          <input type="range" min="3" max="97" value="52" aria-label="Premakni ločnico med oblakom točk in izrisom">
+        </div>
+
+        <div class="hero-bottom">
+          <div data-rotate>
+            <p class="question" data-rotate-text aria-live="polite">Kaj se vidi skozi okno, ki ga <span class="soft">še ni?</span></p>
+            <div class="dots" data-rotate-dots></div>
+          </div>
+          <p class="audience-line">Za nepremičninske agencije, investitorje in graditelje.</p>
+          <div class="hero-cta">
+            <a class="btn" href="#kontakt">Imam podobno vprašanje</a>
+            <small>Pošljite naslov ali načrt in vprašanje.</small>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -72,13 +100,13 @@
       </div>
     </section>
 
-    <!-- KAJ DELAMO: how a model is built (layers) and what the client gets.
+    <!-- TEHNOLOGIJA: how a model is built (layers) and what the client gets.
          Hairline index rows next to one drawing; deliberately no feature cards. -->
-    <section class="section" id="kaj-delamo" aria-labelledby="kaj-delamo-title">
+    <section class="section" id="tehnologija" aria-labelledby="kaj-delamo-title">
       <div class="wrap">
         <div class="section-head">
           <span class="label num">02</span>
-          <span class="label">Kaj delamo</span>
+          <span class="label">Tehnologija</span>
         </div>
         <div class="grid">
           <div class="build-intro">

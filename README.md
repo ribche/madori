@@ -72,7 +72,7 @@ Galerija se izriše v ritmu: ena slika čez celo širino, nato par (širša levo
 - **Projekti** v `data/projects.json` so izmišljeni primeri (`"example": true`). Ko dodaš prave, izbriši primere in opombo pod naslovom "Izbrani projekti" v `index.html`.
 - **E-poštni naslov** `info@madori.si` (v `index.html` in `js/site.js`, konstanta `CONTACT_EMAIL`). Ne vem, ali ta domena obstaja ali je prosta.
 - **Wordmark** "madori" (navaden tekst v glavi obeh strani).
-- **"Ogled v brskalniku"** v razdelku Kaj delamo: preveri, da je pregledovalnik res pripravljen za stranke.
+- **"Ogled v brskalniku"** v razdelku Tehnologija: preveri, da je pregledovalnik res pripravljen za stranke.
 
 ## Kontaktni obrazec
 
@@ -86,6 +86,8 @@ Zaledja ni. Obrazec pošilja polja `name`, `email`, `message` (in skrito polje `
 
 ## Pisave, barve, gibanje
 
-- Pisavi Newsreader in IBM Plex Mono se nalagata z Google Fonts (povezava v `<head>` obeh HTML datotek).
+- Pisava Hanken Grotesk se nalaga z Google Fonts (povezava v `<head>` obeh HTML datotek).
+- Stran je narejena samo za računalnik (širina 1280 px). V ožjem oknu jo `js/site.js` sorazmerno pomanjša, postavitve za telefon ni.
+- **Vrh strani** (`js/hero.js`): oblak točk je narisan v kodi in ni pravi lidar, kartica katastra je izmišljen primer. Oboje zamenjaj s pravim modelom.
 - Barve in velikosti pisave spreminjaš na vrhu `css/style.css` (`:root`).
 - Razkrivanje slik ob pomikanju se samodejno izklopi, če ima obiskovalec v sistemu vklopljeno zmanjšano gibanje.

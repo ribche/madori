@@ -5,22 +5,19 @@
    ========================================================================== */
 
 :root {
-  /* Palette: two colours (ink + rust accent) on a warm paper neutral.
-     Contrast on --paper: ink 15.1:1, muted 6.2:1, accent 6.8:1 (WCAG AA+). */
-  --paper: #f3f0ea;
-  --ink: #1c1b19;
-  --muted: #5c5850;
-  --accent: #8a3a1e;
-  --rule: #cec8bc;          /* decorative hairlines only, never text */
-  --placeholder: #e3ded4;
-  /* Dark bands (deliverables, contact, footer). Contrast on --ink:
-     paper 15.1:1, paper-muted 6.8:1, accent-light 6.5:1. */
-  --paper-muted: #a9a296;
-  --accent-light: #d98c66;
+  /* Palette "papir in grafit": paper, graphite ink, warm grey. No colour accent.
+     Contrast on --paper: ink 15.4:1, muted 5.0:1. */
+  --paper: #f2efe8;
+  --ink: #1c1c1a;
+  --muted: #625e56;
+  --accent: #1c1c1a;
+  --rule: #d3cdc1;          /* decorative hairlines only, never text */
+  --placeholder: #e6e1d6;
+  --band: #e6e1d6;          /* background behind the point cloud */
 
-  /* Type families: editorial serif for voice, mono for data/labels. */
-  --font-serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  /* One family for everything: Hanken Grotesk (labels use the same face). */
+  --font-serif: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
 
   /* Fluid type scale (~1.25 on phones, ~1.33 on wide screens). */
   --step--1: clamp(0.72rem, 0.70rem + 0.10vw, 0.78rem);  /* mono labels */
@@ -100,8 +97,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   font-family: var(--font-mono);
   font-size: var(--step--1);
   font-weight: 400;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
   line-height: 1.4;
   color: var(--muted);
 }
@@ -141,23 +137,13 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 }
 /* Wordmark: spaced mono capitals, like a title-block label on a drawing.
    margin-right cancels the trailing letter-space so it aligns optically. */
-.wordmark {
-  font-family: var(--font-mono);
-  font-weight: 500;
-  font-size: 0.95rem;
-  line-height: 1;
-  letter-spacing: 0.32em;
-  margin-right: -0.32em;
-  text-transform: uppercase;
-  text-decoration: none;
-}
+.wordmark { font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1; text-decoration: none; }
+.brand { display: flex; align-items: baseline; gap: 14px; margin-right: auto; }
+.tagline { color: var(--muted); font-size: 1rem; }
 /* Navigation stays visible on phones: only three links, no hamburger. */
 .site-nav ul { display: flex; gap: clamp(14px, 3vw, 40px); }
 .site-nav a {
-  font-family: var(--font-mono);
-  font-size: var(--step--1);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 1.05rem;
   text-decoration: none;
   padding-block: 6px;
   background: linear-gradient(var(--accent), var(--accent)) left bottom / 0 1px no-repeat;
@@ -165,39 +151,43 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 }
 .site-nav a:hover, .site-nav a[aria-current="page"] { background-size: 100% 1px; }
 
-/* ---------- Hero ---------- */
-/* Asymmetric: statement on the left 5 columns, image bleeds off the right edge. */
-.hero { padding-top: clamp(32px, 6vw, 88px); }
-.hero .grid { align-items: end; row-gap: 32px; }
-.hero-text { grid-column: 1 / span 5; padding-bottom: 8px; }
-.hero-title {
-  /* Larger than --step-5 on wide screens so the statement fills its column. */
-  font-size: clamp(2.55rem, 1.3rem + 4.3vw, 6.4rem);
-  font-weight: 300;
-  line-height: 1.02;
-  letter-spacing: -0.025em;
-  margin-top: 20px;
-}
-.hero-title em { font-style: italic; font-weight: 300; }
-.hero-meta {
-  margin-top: 36px;
-  display: grid; grid-template-columns: auto 1fr; gap: 6px 20px;
-  border-top: 1px solid var(--rule); padding-top: 14px;
-}
-.hero-media {
-  grid-column: 6 / -1;
-  margin-block: 0;
-}
-/* Keep the whole hero (header + image + caption) inside one screen on large
-   monitors: the frame keeps its width but never grows taller than this. */
-.hero-media .media { max-height: calc(100svh - 200px); min-height: 320px; }
-.hero-media {
-  /* Bleed to the viewport edge on the right (cancels the gutter). */
-  margin-right: calc(-1 * var(--gutter));
-}
-@media (min-width: 1760px) {
-  .hero-media { margin-right: calc(-1 * (var(--gutter) + (100vw - var(--max)) / 2)); }
-}
+/* ---------- Hero (layout 1) ----------
+   Statement on top, the point cloud / render slider across the full width,
+   then the rotating question, audience and the call to action. */
+.hero { padding-block: 28px 0; }
+.hero-top { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 64px; align-items: end; margin-bottom: 28px; }
+.hero-title { font-size: 3rem; font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; max-width: 16em; }
+.hero-sub { font-size: 1.4rem; line-height: 1.35; color: var(--muted); }
+
+.compare { position: relative; height: 440px; overflow: hidden; background: var(--band); }
+.compare canvas, .compare .render { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.compare .render { object-fit: cover; clip-path: inset(0 0 0 var(--split, 52%)); }
+.compare .split-line { position: absolute; top: 0; bottom: 0; left: var(--split, 52%); width: 2px; margin-left: -1px; background: #fff; pointer-events: none; }
+.compare .split-knob { position: absolute; top: 50%; left: var(--split, 52%); width: 42px; height: 42px; margin: -21px 0 0 -21px; border-radius: 50%;
+  background: #fff; color: var(--ink); display: grid; place-items: center; font-size: 15px; pointer-events: none; }
+.compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; z-index: 3; }
+.compare:focus-within { outline: 2px solid var(--ink); outline-offset: 3px; }
+.compare .tag { position: absolute; top: 16px; z-index: 2; pointer-events: none; font-size: 13px; padding: 5px 9px; background: var(--paper); color: var(--ink); }
+.compare .tag--l { left: 16px; } .compare .tag--r { right: 16px; }
+.cadastre { position: absolute; left: 20px; bottom: 20px; width: 240px; z-index: 2; pointer-events: none; background: var(--paper); border: 1px solid var(--rule); padding: 10px; display: grid; gap: 6px; }
+.cadastre .pl { fill: none; stroke: var(--muted); stroke-width: 1; opacity: .6; }
+.cadastre .mine { fill: var(--ink); fill-opacity: .16; stroke: var(--ink); stroke-width: 2; }
+.cadastre .hs { fill: none; stroke: var(--ink); stroke-width: 1.2; }
+.cadastre text { fill: var(--muted); font-size: 9px; font-family: var(--font-serif); }
+.cadastre text.on { fill: var(--ink); font-weight: 600; font-size: 10px; }
+.cadastre p { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+
+.hero-bottom { display: grid; grid-template-columns: minmax(0, 1fr) 280px auto; gap: 56px; align-items: start; padding-block: 28px 8px; }
+.question { font-size: 1.9rem; font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; min-height: 1.15em; transition: opacity .3s; }
+.question.is-fading { opacity: 0; }
+.question .soft { color: var(--muted); }
+.dots { display: flex; gap: 6px; margin-top: 14px; }
+.dots button { width: 26px; height: 4px; border: 0; padding: 0; background: var(--rule); cursor: pointer; }
+.dots button[aria-current="true"] { background: var(--ink); }
+.audience-line { font-size: 1.05rem; line-height: 1.4; }
+.hero-cta { display: grid; gap: 8px; justify-items: start; }
+.hero-cta .btn { text-decoration: none; }
+.hero-cta small { font-size: 0.9rem; color: var(--muted); }
 
 /* ---------- Media / placeholder frames ---------- */
 .media {
@@ -225,7 +215,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .placeholder-tag {
   align-self: flex-start;
   font-family: var(--font-mono); font-size: var(--step--1);
-  letter-spacing: 0.08em; text-transform: uppercase;
+  
   border: 1px solid currentColor; padding: 2px 6px; color: var(--ink);
   position: relative; z-index: 1;
 }
@@ -297,7 +287,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 .deliver dt::before {
   content: counter(deliver, upper-alpha);
   display: block; margin-bottom: 8px;
-  font-family: var(--font-mono); font-size: var(--step--1); letter-spacing: 0.08em;
+  font-family: var(--font-mono); font-size: var(--step--1);
   color: var(--accent);
 }
 .deliver dd { color: var(--muted); margin-top: 8px; max-width: 40ch; }
@@ -305,12 +295,12 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
 
 /* Dark surfaces: re-map the palette tokens locally, so every child (labels,
    rules, inputs, the button, focus rings) inverts without extra rules. */
-.site-header, .deliver, .contact, .site-footer {
-  --paper: #1c1b19;
-  --ink: #f3f0ea;
-  --muted: #a9a296;          /* = --paper-muted, 6.8:1 on dark */
-  --accent: #d98c66;         /* = --accent-light, 6.5:1 on dark */
-  --rule: rgba(243, 240, 234, 0.2);
+.deliver, .contact, .site-footer {
+  --paper: #1c1c1a;
+  --ink: #f2efe8;
+  --muted: #aaa597;          /* 7.4:1 on dark */
+  --accent: #f2efe8;
+  --rule: rgba(242, 239, 232, 0.2);
   background: var(--paper);
   color: var(--ink);
 }
@@ -387,7 +377,7 @@ a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em
   border: 1px solid var(--ink); border-radius: 0;
   padding: 14px 22px;
   font-family: var(--font-mono); font-size: var(--step--1);
-  letter-spacing: 0.08em; text-transform: uppercase;
+  
   transition: background-color 0.25s, color 0.25s;
 }
 .btn:hover { background: transparent; color: var(--ink); }
@@ -442,31 +432,10 @@ main:has(> .contact:last-child) + .site-footer { margin-top: 0; }
 .pager-title { font-size: var(--step-1); }
 .pager .next { text-align: right; margin-left: auto; }
 
-/* ---------- Responsive ---------- */
-@media (max-width: 960px) {
-  .hero-text { grid-column: 1 / -1; }
-  .hero-media { grid-column: 1 / -1; margin-left: calc(-1 * var(--gutter)); }
-  .build-intro, .layers { grid-column: 1 / -1; }
-  .build-fig { grid-column: 1 / -1; grid-row: auto; margin-top: 48px; }
-  .layers { grid-row: auto; }
-  .deliver { grid-row: auto; }
-  .deliver-col:first-child, .deliver-col:last-child { grid-column: 1 / -1; }
-  .deliver-col:last-child { border-left: 0; padding-left: 0; border-top: 1px solid var(--rule); padding-top: 28px; }
-  .contact-aside, .contact-form { grid-column: 1 / -1; }
-  .detail-title, .detail-specs, .detail-text { grid-column: 1 / -1; }
-}
-
-@media (max-width: 720px) {
-  /* Projects collapse into one column but keep the numbered metadata rhythm. */
-  .project .media, .project .project-info,
-  .project:nth-child(n) .media, .project:nth-child(n) .project-info { grid-column: 1 / -1; grid-row: auto; }
-  .project:nth-child(3n+2) .media { --ratio: 4 / 5; }
-  .audience-row .num { grid-column: 1 / -1; padding-top: 0; }
-  .audience-row h3 { grid-column: 1 / -1; margin-top: 6px; }
-  .audience-row p { grid-column: 1 / -1; margin-top: 12px; }
-  .gallery .g-left, .gallery .g-right { grid-column: 1 / -1; }
-
-}
+/* ---------- Desktop only ----------
+   The site is laid out for a desktop browser only. In a window narrower than
+   1280px, js/site.js scales the whole page down instead of reflowing it. */
+body { min-width: 1280px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

@@ -116,6 +116,14 @@
     onScroll();
   }
 
+  /* ---------- Desktop-only layout ----------
+     The page is designed at 1280px. In a narrower window, scale the whole
+     page down (CSS zoom) instead of reflowing it into a phone layout. */
+  function fitWidth() {
+    var w = document.documentElement.clientWidth;
+    document.body.style.zoom = w < 1280 ? String(w / 1280) : '';
+  }
+
   function initYear() {
     document.querySelectorAll('[data-year]').forEach(function (el) {
       el.textContent = new Date().getFullYear();
@@ -123,6 +131,8 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    fitWidth();
+    window.addEventListener('resize', fitWidth);
     initHeader();
     initYear();
     observeReveals(document);

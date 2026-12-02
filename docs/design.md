@@ -1,3 +1,5 @@
+> **Posodobitev 2026-12-02:** videz je zamenjan s postavitvijo 1 (misel zgoraj, drsnik oblak točk / izris, vprašanje spodaj), barvami »papir in grafit« in pisavo Hanken Grotesk. Spodnji opis pisav Newsreader in IBM Plex Mono je zgodovinski.
+
 # Oblikovalska obrazložitev: Madori v0.1
 
 Kratko: renderji so glavni junak, vse ostalo je tiho ozadje. Stran mora v 5 sekundah povedati "pravi 3D modeli nepremičnin" in nato stopiti na stran.
